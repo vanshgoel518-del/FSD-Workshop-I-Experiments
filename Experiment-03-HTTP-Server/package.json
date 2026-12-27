@@ -1,0 +1,9 @@
+{
+  "name": "experiment-03-http-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Basic HTTP server using Node.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
