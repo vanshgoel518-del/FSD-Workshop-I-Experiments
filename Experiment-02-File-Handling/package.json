@@ -1,0 +1,9 @@
+{
+  "name": "experiment-02-file-handling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Asynchronous file CRUD operations using Node.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  }
+}
