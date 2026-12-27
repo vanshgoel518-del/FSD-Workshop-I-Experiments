@@ -1,0 +1,9 @@
+{
+  "name": "exp1-events",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js EventEmitter and event loop experiment",
+  "scripts": {
+    "start": "node event-demo.js"
+  }
+}
